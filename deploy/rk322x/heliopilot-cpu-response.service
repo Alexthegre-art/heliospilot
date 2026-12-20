@@ -1,0 +1,13 @@
+[Unit]
+Description=HelioPilot CPU frequency response
+ConditionPathExists=/sys/devices/system/cpu/cpufreq/ondemand/sampling_rate
+After=cpufrequtils.service
+Before=heliopilot-gateway.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'echo 50000 > /sys/devices/system/cpu/cpufreq/ondemand/sampling_rate'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

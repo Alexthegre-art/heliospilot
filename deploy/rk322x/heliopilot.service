@@ -1,0 +1,16 @@
+[Unit]
+Description=HelioPilot controller
+
+[Service]
+DynamicUser=yes
+StateDirectory=heliopilot-controller
+StateDirectoryMode=0700
+EnvironmentFile=/etc/heliopilot/controller.env
+EnvironmentFile=-/etc/heliopilot/heating.env
+WorkingDirectory=/opt/heliopilot/current
+ExecStart=@NODE@ server/start.ts
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

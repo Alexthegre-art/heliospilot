@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=HelioPilot
+Comment=Open the local hot water dashboard
+Comment[el]=Άνοιγμα του τοπικού πίνακα ζεστού νερού
+Exec=xdg-open http://127.0.0.1:4173/
+Icon=heliopilot
+Terminal=false
+Categories=Utility;

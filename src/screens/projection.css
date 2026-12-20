@@ -1,0 +1,29 @@
+.projection-temperatures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.projection-temperatures > div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: clamp(10px, 3vw, 18px);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+}
+
+.projection-temperatures span, .projection-temperatures small { color: var(--muted); font-size: .85rem; }
+.projection-temperatures strong { font-size: clamp(1.7rem, 6vw, 2.45rem); letter-spacing: -.05em; }
+.projection-summary { margin: 0; line-height: 1.55; }
+
+.projection-sources, .projection-runs { list-style: none; padding: 0; margin: 0; }
+.projection-sources { display: grid; gap: 13px; }
+.projection-sources > li { padding: 0 0 13px; border-bottom: 1px solid var(--line); }
+.projection-sources > li:last-child { padding-bottom: 0; border-bottom: 0; }
+.projection-source-title, .projection-source-meta, .projection-runs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.projection-source-title svg { color: var(--accent-strong); flex: 0 0 auto; }
+.projection-source-title strong { margin-inline-end: auto; }
+.projection-source-meta { margin-block: 6px; color: var(--muted); font-size: .875rem; }
+.projection-runs { font-size: .85rem; font-variant-numeric: tabular-nums; }
+.projection-runs > li { border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
